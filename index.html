@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Святкове бінго GoIT</title>
+<meta name="description" content="Інтерактивна новорічна картка 3 на 3 з активностями для студентів GoIT.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Unbounded:wght@600;900&family=Yeseva+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div id="snow" aria-hidden="true"></div>
+  <div class="w">
+    <div class="logo">GoIT</div>
+    <h1>Святкове бінго</h1>
+    <p>Обирайте будь-які дії з картки у своєму темпі та відкривайте подарунки ✨</p>
+    <div class="date">✦ До 08.01.2027 включно ✦</div>
+  </div>
+  <svg id="scene" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</header>
+
+<main>
+  <section class="rules">
+  <h2>Правила гри</h2>
+  <ol class="how">
+    <li>Обирайте картки та виконуйте завдання.</li>
+    <li>Щоб отримати подарунок, потрібно закрити щонайменше 3 картки. Що більше карток, то більше бонусів!</li>
+    <li>Натисніть на картку, щоб побачити умови виконання завдання.</li>
+  </ol>
+  <ul class="gifts" id="gifts" aria-label="Подарунки"></ul>
+  </section>
+  <section class="card">
+    <div class="prog"><span id="count" role="status">Виконано дій: 0 з 9</span><span class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+    <div id="grid"></div>
+    <div class="notes">
+      <p>* Немає боргів? Здайте наступне ДЗ до дедлайну.</p>
+      <p>** Якщо друг купив курс.</p>
+    </div>
+  </section>
+  <p class="hint">Отримані бонуси можна використати до <b>01.04.2027</b>.</p>
+  <p class="hint">Виконали дію? Надішліть підтвердження куратору 💛<br>Позначки на картці зберігаються лише у Вашому браузері.</p>
+  <div class="under">
+    <button id="again" hidden>Мої подарунки</button>
+    <button id="reset" hidden>Почати спочатку</button>
+  </div>
+</main>
+
+<dialog id="info" aria-labelledby="t">
+  <div class="ico" id="i" aria-hidden="true"></div>
+  <h2 id="t"></h2>
+  <div id="b"></div>
+  <div class="act"><button class="main" id="do"></button><button id="close">Закрити</button></div>
+</dialog>
+<dialog id="win" aria-labelledby="wt">
+  <div class="ico" aria-hidden="true">🎉</div>
+  <h2 id="wt"></h2>
+  <p id="wp"></p>
+  <p>Отримані бонуси можна використати до 01.04.2027.</p>
+  <p>Надішліть підтвердження куратору свого потоку до 08.01.2027 включно.</p>
+  <div class="act"><button class="main" id="ok">Добре</button></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
